@@ -3,4 +3,4 @@ Nim  :2406101
 Kelas: C
 Kakas:drawio
 
-pertemuan 8 SEQUENCE DIAGRAM
+pertemuan 9 component diagram
